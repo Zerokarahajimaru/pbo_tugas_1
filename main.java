@@ -1,6 +1,5 @@
 import java.math.BigInteger;
 import java.util.Scanner;
-import java.lang.Math;
 
 class acuy{
     public static void main(String [] argsv){
@@ -21,9 +20,10 @@ class acuy{
                 System.out.println("* byte");
             }
        
-Math.round
-    }else System.out.println(number_to_convert + " cant be fitted anywhere");
-}
+    }else 
+        System.out.println(number_to_convert + " cant be fitted anywhere");
+        input.close();
+    }
 }
 /*
 return -1 kalau lebih kecil
