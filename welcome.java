@@ -7,7 +7,7 @@ public static void main(String[] args)
     for(int i = 0;i<greeting.length();i++){
         System.out.println("=");
         if(i == greeting.length() -1 ){
-            System.out.println(i+1 + "alkjkjd");
+            System.out.println(i+1 + " total dari looping");
         }
     }
     System.out.println("berhasil");
